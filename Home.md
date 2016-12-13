@@ -4,10 +4,10 @@ Welcome to the shoppers wiki!
  * Fred Garcia
    * Project Manager
  * Dale Torre
-  * Back-end Developer
+   * Back-end Developer
  * Robert Capapas
-  * Front-End Developer/Designer
+   * Front-End Developer/Designer
  * John Tajonera
-  * Front-End Developer
+   * Front-End Developer
  * Debbie Severino
-  * Intern / System analyst
+   * Intern / System analyst
