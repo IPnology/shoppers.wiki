@@ -2,7 +2,7 @@ Welcome to the shoppers wiki!
 
 * Team rules
  * Fred Garcia
-  * Project Manager
+   * Project Manager
  * Dale Torre
   * Back-end Developer
  * Robert Capapas
